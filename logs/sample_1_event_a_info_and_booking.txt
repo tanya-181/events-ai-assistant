@@ -1,0 +1,22 @@
+# sample_1_event_a_info_and_booking
+Event: Global Tech Summit (session 846bfcca)
+
+User: Hi, when does registration open?
+Bot:  Registration opens at 8:00 AM.
+      [route=rag]
+
+User: Where is Hall A?
+Bot:  Hall A is on Level 1.
+      [route=rag]
+
+User: Can you check my booking status?
+Bot:  Sure, please share your booking ID and I'll check the status.
+      [route=booking_ask_id]
+
+User: BK12345
+Bot:  Booking BK12345 for A is confirmed.
+      [route=booking_api]
+
+User: Do sponsors get lounge access?
+Bot:  VIP sponsors have lounge access.
+      [route=rag]

@@ -1,0 +1,10 @@
+# sample_3_event_a_vip_escalation
+Event: Global Tech Summit (session c7266a67)
+
+User: Is there a lounge?
+Bot:  VIP sponsors have lounge access.
+      [route=rag]
+
+User: I am a VIP sponsor and unhappy.
+Bot:  Thank you for letting us know you're a VIP. I'm escalating this to our VIP support team now. Ticket: VIP-3c621e.
+      [route=escalated_vip]
