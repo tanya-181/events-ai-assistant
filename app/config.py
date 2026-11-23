@@ -18,4 +18,4 @@ LOG_FILE = os.path.join(BASE_DIR, "logs", "conversations.jsonl")
 # Optional LLM (Gemini). If GEMINI_API_KEY is not set, the assistant
 # answers directly from the retrieved text (still RAG, no generation step).
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
